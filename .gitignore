@@ -1,10 +1,7 @@
-node_modules/
-dist/
-.env
-*.log
-__pycache__/
-*.py[cod]
-workspace/Artifacts/
-ingestion/
-.venv/
+build/
+.gradle/
+*.apk
+*.aar
+.idea/
 .DS_Store
+*.log
