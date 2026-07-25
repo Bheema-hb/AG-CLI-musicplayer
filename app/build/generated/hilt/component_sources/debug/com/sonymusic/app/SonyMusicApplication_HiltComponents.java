@@ -1,6 +1,8 @@
 package com.sonymusic.app;
 
 import com.sonymusic.app.di.AppModule;
+import com.sonymusic.app.di.DatabaseModule;
+import com.sonymusic.app.di.RepositoryModule;
 import dagger.Binds;
 import dagger.Component;
 import dagger.Module;
@@ -127,7 +129,9 @@ public final class SonyMusicApplication_HiltComponents {
       modules = {
           AppModule.class,
           ApplicationContextModule.class,
+          DatabaseModule.class,
           HiltWrapper_FragmentGetContextFix_FragmentGetContextFixModule.class,
+          RepositoryModule.class,
           ActivityRetainedCBuilderModule.class,
           ServiceCBuilderModule.class
       }

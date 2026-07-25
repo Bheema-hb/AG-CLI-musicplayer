@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sonymusic.app.data.repository.MusicRepositoryImplTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-07-25T17:50:06" hostname="TJ-MB-108.local" time="0.31">
+  <properties/>
+  <testcase name="testSearchSongs" classname="com.sonymusic.app.data.repository.MusicRepositoryImplTest" time="0.08"/>
+  <testcase name="testRecentlyPlayedFiltersStaleMediaFiles" classname="com.sonymusic.app.data.repository.MusicRepositoryImplTest" time="0.048"/>
+  <testcase name="testGetSongsWithFavorites" classname="com.sonymusic.app.data.repository.MusicRepositoryImplTest" time="0.051"/>
+  <testcase name="testEmptyStorageReturnsEmptyList" classname="com.sonymusic.app.data.repository.MusicRepositoryImplTest" time="0.042"/>
+  <testcase name="testPlaylistsAndSongAssociation" classname="com.sonymusic.app.data.repository.MusicRepositoryImplTest" time="0.088"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
