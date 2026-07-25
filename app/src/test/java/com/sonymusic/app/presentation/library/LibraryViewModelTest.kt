@@ -8,6 +8,7 @@ import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.test.*
 import org.junit.After
 import org.junit.Assert.*
@@ -25,7 +26,7 @@ class LibraryViewModelTest {
     fun setUp() {
         Dispatchers.setMain(testDispatcher)
         fakeRepository = FakeMusicRepository()
-        
+
         // Seed test songs
         val sampleSongs = listOf(
             Song(1L, "Bohemian Rhapsody", "Queen", "A Night at the Opera", 354000L, "content://1", "art://1", false),
@@ -44,6 +45,7 @@ class LibraryViewModelTest {
     @Test
     fun `initial uiState contains all songs and correct tab`() = runTest {
         viewModel = LibraryViewModel(fakeRepository)
+        backgroundScope.launch { viewModel.uiState.collect {} }
         testScheduler.advanceUntilIdle()
 
         val state = viewModel.uiState.value
@@ -55,10 +57,10 @@ class LibraryViewModelTest {
     @Test
     fun `search query filters songs by title, artist, or album after 300ms debounce`() = runTest {
         viewModel = LibraryViewModel(fakeRepository)
+        backgroundScope.launch { viewModel.uiState.collect {} }
         testScheduler.advanceUntilIdle()
 
         viewModel.onSearchQueryChanged("Beatles")
-        // Advance past 300ms debounce threshold
         testScheduler.advanceTimeBy(350L)
         testScheduler.advanceUntilIdle()
 
@@ -70,6 +72,7 @@ class LibraryViewModelTest {
     @Test
     fun `clearing search query restores full song list`() = runTest {
         viewModel = LibraryViewModel(fakeRepository)
+        backgroundScope.launch { viewModel.uiState.collect {} }
         testScheduler.advanceUntilIdle()
 
         viewModel.onSearchQueryChanged("Beatles")
@@ -87,6 +90,7 @@ class LibraryViewModelTest {
     @Test
     fun `tab selection updates selectedTab in uiState`() = runTest {
         viewModel = LibraryViewModel(fakeRepository)
+        backgroundScope.launch { viewModel.uiState.collect {} }
         testScheduler.advanceUntilIdle()
 
         viewModel.onTabSelected(LibraryTab.ALBUMS)
@@ -98,6 +102,7 @@ class LibraryViewModelTest {
     @Test
     fun `albums and artists are correctly categorized from songs`() = runTest {
         viewModel = LibraryViewModel(fakeRepository)
+        backgroundScope.launch { viewModel.uiState.collect {} }
         testScheduler.advanceUntilIdle()
 
         val state = viewModel.uiState.value
@@ -112,6 +117,7 @@ class LibraryViewModelTest {
     @Test
     fun `createPlaylist invokes repository createPlaylist`() = runTest {
         viewModel = LibraryViewModel(fakeRepository)
+        backgroundScope.launch { viewModel.uiState.collect {} }
         testScheduler.advanceUntilIdle()
 
         viewModel.createPlaylist("Road Trip")
@@ -125,6 +131,7 @@ class LibraryViewModelTest {
     @Test
     fun `toggleFavorite toggles favorite status in repository`() = runTest {
         viewModel = LibraryViewModel(fakeRepository)
+        backgroundScope.launch { viewModel.uiState.collect {} }
         testScheduler.advanceUntilIdle()
 
         val targetSong = fakeRepository.songsFlow.value.first()
