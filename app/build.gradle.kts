@@ -60,6 +60,7 @@ dependencies {
     // Core KTX & Lifecycle
     implementation("androidx.core:core-ktx:1.12.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.7.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0")
 
     // Activity Compose
@@ -74,6 +75,9 @@ dependencies {
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.material3:material3")
+
+    // Coil Image Loading
+    implementation("io.coil-kt:coil-compose:2.6.0")
 
     // Dependency Injection - Hilt
     implementation("com.google.dagger:hilt-android:2.50")
@@ -105,4 +109,5 @@ dependencies {
     // Debug Tooling
     debugImplementation("androidx.compose.ui:ui-tooling")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
+    debugImplementation("com.squareup.leakcanary:leakcanary-android:2.13")
 }
