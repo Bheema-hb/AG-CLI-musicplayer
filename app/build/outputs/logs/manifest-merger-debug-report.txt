@@ -1,0 +1,383 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:2:1-23:12
+INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:2:1-23:12
+INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:2:1-23:12
+INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:2:1-23:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.1.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/6673a7740876c943f7f3202b1eb30541/transformed/hilt-navigation-compose-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.1.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/b42beb4c24aa99a455e475c68e9946e5/transformed/hilt-navigation-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:hilt-android:2.50] /Users/datamatics/.gradle/caches/9.5.1/transforms/7a438238a4500392f7e6ad5fdc6b9ce2/transformed/hilt-android-2.50/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/09b82d1a13c765674293880d62d06deb/transformed/fragment-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.material3:material3-android:1.2.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ed76656641fecd92f6c8583e8b6831ce/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-compose:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/209b6a0cb0101f38346876b5209b2e67/transformed/navigation-compose-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.material:material-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/e9be369dbc3779e77bb18619fb5218f8/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/cc77874af23eba5de0c7be377059157d/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/3ead100ad4baa5aaad6640333f0f97a3/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/a0b6d15e04fafb1933488ac40f1fd7e0/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/ced68b1b4472be982cbe894328cc0480/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/23cdcfd58f70048b57aca3fb167668f7/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/9df5e6ebefec7c50714a9b7415fd2ac8/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/2f6f35fe352126c3064d6aaa08dc3339/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/79056c6107b8a1f5a3e85316e236f66f/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/02a526fdc31437070e9e29fb0eb7b976/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/6e083c711a5377e4eafd954e1c38fac1/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/2a4511b6c946272d5515c2e48a2fa05b/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/6f7c01ae2b4f56f2f5d63700b48f24c3/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/b2ce51c39bc818f47d748efda34ced52/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/cec99c3aea74559488582976c488b514/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/7312bfd270d24dd7a42ebbb7ba614e84/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/e21c2ca77e2a0c93fea22ee2a5e22604/transformed/navigation-runtime-ktx-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.navigation:navigation-runtime:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/9fbbaf7e99f366c37d231e3073fddf48/transformed/navigation-runtime-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/657d1e0642f292901ee305a9ec8b9909/transformed/navigation-common-ktx-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.navigation:navigation-common:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67024c9c6466c468325d10846e261e34/transformed/navigation-common-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/500786bc051776f8cee8acf949fab252/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/51a4597bbed62316d46b586d0decee8d/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/4a72ab6d9c385b1d76dc110ae3f88709/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/45ca37f174a8be3a05ccebe0c67c19ee/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ea5e72a7f52ec6ebe9e88d25c0d80d41/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/8b01dce28aff0f34a2f8281cadb426ba/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/9718ae504ae355913ca5f032a349b0c0/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/2416a328a5a2e2fc9381a0e7b579a63a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/6f96a3e06c77559a765a48680f29a740/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/a6bd9523e719fa1270d7b9ba9af3aa66/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/09078fa2f36bafc394437668ac70bfb8/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/761faf059865373baed5b89c44908212/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ce7913ee8a43ad0c21af8c1fead944cd/transformed/lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/c13b3978e3109f1d5d5e09bdcfac6a5f/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/datamatics/.gradle/caches/9.5.1/transforms/0a86e93e9ce99f84a99e740526391237/transformed/activity-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.8.2] /Users/datamatics/.gradle/caches/9.5.1/transforms/3e2a4d08fccdf891cf68b483f8e488d2/transformed/activity-compose-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.2] /Users/datamatics/.gradle/caches/9.5.1/transforms/a5a19f9395a1f9b9ce323583c1e09642/transformed/activity-1.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/24a0c74ceb8b8390565aeeef2e88db2c/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/2563cc802536ffa3f77f9c50ff77ce38/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/b1c19698bbc274a4372ceea5771a375e/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/387ac546e5fe64c18ac57697e989144f/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/68ce665a749841f1f7fe91086c8ff10c/transformed/core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67ce3ab2b96d282902b2774a9a0fc26f/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/b18ef9ea57f7f4b77abea2aaaabb7507/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/1723a2bdd23c019ecd25967ac3fbd9e1/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/a23021ecb66b2ad8235bd19697423d89/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/1ba489f0d8654d1c1239ffe277e62d29/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/f75b8e56863c3401be75b50299ced732/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/97eb6dd9e1ad92671c7aa39da56cc6e0/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/118c97876c32d9823d7d1e47baacd6aa/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/76e91f204d0c87eb0191f50744d88a9a/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/daf92ee888771cc0c81511ad6f67e9d0/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/c48ef3879e37aff049e0bb48638d26e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/c856e35a04deeda0a1d707977e7c09eb/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.50] /Users/datamatics/.gradle/caches/9.5.1/transforms/d4f4e552f60b34691d8a8fb10a4c78ba/transformed/dagger-lint-aar-2.50/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:4:5-21:19
+INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:4:5-21:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/cec99c3aea74559488582976c488b514/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/cec99c3aea74559488582976c488b514/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/7312bfd270d24dd7a42ebbb7ba614e84/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/7312bfd270d24dd7a42ebbb7ba614e84/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ea5e72a7f52ec6ebe9e88d25c0d80d41/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ea5e72a7f52ec6ebe9e88d25c0d80d41/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67ce3ab2b96d282902b2774a9a0fc26f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67ce3ab2b96d282902b2774a9a0fc26f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/118c97876c32d9823d7d1e47baacd6aa/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/118c97876c32d9823d7d1e47baacd6aa/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/c48ef3879e37aff049e0bb48638d26e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/c48ef3879e37aff049e0bb48638d26e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:10:9-35
+	android:label
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:8:9-41
+	android:roundIcon
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:9:9-63
+	android:icon
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:7:9-58
+	android:allowBackup
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:11:9-47
+	android:name
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:5:9-45
+activity#com.sonymusic.app.MainActivity
+ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:12:9-20:20
+	android:exported
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:14:13-36
+	android:theme
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:15:13-51
+	android:name
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:13:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:16:13-19:29
+action#android.intent.action.MAIN
+ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:17:17-69
+	android:name
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:17:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:18:17-77
+	android:name
+		ADDED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:18:27-74
+uses-sdk
+INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml
+INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml
+MERGED from [androidx.hilt:hilt-navigation-compose:1.1.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/6673a7740876c943f7f3202b1eb30541/transformed/hilt-navigation-compose-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.1.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/6673a7740876c943f7f3202b1eb30541/transformed/hilt-navigation-compose-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.1.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/b42beb4c24aa99a455e475c68e9946e5/transformed/hilt-navigation-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.1.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/b42beb4c24aa99a455e475c68e9946e5/transformed/hilt-navigation-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:hilt-android:2.50] /Users/datamatics/.gradle/caches/9.5.1/transforms/7a438238a4500392f7e6ad5fdc6b9ce2/transformed/hilt-android-2.50/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.50] /Users/datamatics/.gradle/caches/9.5.1/transforms/7a438238a4500392f7e6ad5fdc6b9ce2/transformed/hilt-android-2.50/AndroidManifest.xml:18:3-42
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/09b82d1a13c765674293880d62d06deb/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/09b82d1a13c765674293880d62d06deb/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.material3:material3-android:1.2.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ed76656641fecd92f6c8583e8b6831ce/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ed76656641fecd92f6c8583e8b6831ce/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-compose:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/209b6a0cb0101f38346876b5209b2e67/transformed/navigation-compose-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.navigation:navigation-compose:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/209b6a0cb0101f38346876b5209b2e67/transformed/navigation-compose-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.material:material-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/e9be369dbc3779e77bb18619fb5218f8/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/e9be369dbc3779e77bb18619fb5218f8/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/cc77874af23eba5de0c7be377059157d/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/cc77874af23eba5de0c7be377059157d/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/3ead100ad4baa5aaad6640333f0f97a3/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/3ead100ad4baa5aaad6640333f0f97a3/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/a0b6d15e04fafb1933488ac40f1fd7e0/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/a0b6d15e04fafb1933488ac40f1fd7e0/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/ced68b1b4472be982cbe894328cc0480/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/ced68b1b4472be982cbe894328cc0480/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/23cdcfd58f70048b57aca3fb167668f7/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/23cdcfd58f70048b57aca3fb167668f7/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/9df5e6ebefec7c50714a9b7415fd2ac8/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/9df5e6ebefec7c50714a9b7415fd2ac8/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/2f6f35fe352126c3064d6aaa08dc3339/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/2f6f35fe352126c3064d6aaa08dc3339/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/79056c6107b8a1f5a3e85316e236f66f/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/79056c6107b8a1f5a3e85316e236f66f/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/02a526fdc31437070e9e29fb0eb7b976/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/02a526fdc31437070e9e29fb0eb7b976/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/6e083c711a5377e4eafd954e1c38fac1/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/6e083c711a5377e4eafd954e1c38fac1/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/2a4511b6c946272d5515c2e48a2fa05b/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/2a4511b6c946272d5515c2e48a2fa05b/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/6f7c01ae2b4f56f2f5d63700b48f24c3/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/6f7c01ae2b4f56f2f5d63700b48f24c3/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/b2ce51c39bc818f47d748efda34ced52/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/b2ce51c39bc818f47d748efda34ced52/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/cec99c3aea74559488582976c488b514/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/cec99c3aea74559488582976c488b514/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/7312bfd270d24dd7a42ebbb7ba614e84/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/7312bfd270d24dd7a42ebbb7ba614e84/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/e21c2ca77e2a0c93fea22ee2a5e22604/transformed/navigation-runtime-ktx-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/e21c2ca77e2a0c93fea22ee2a5e22604/transformed/navigation-runtime-ktx-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.navigation:navigation-runtime:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/9fbbaf7e99f366c37d231e3073fddf48/transformed/navigation-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.navigation:navigation-runtime:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/9fbbaf7e99f366c37d231e3073fddf48/transformed/navigation-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.navigation:navigation-common-ktx:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/657d1e0642f292901ee305a9ec8b9909/transformed/navigation-common-ktx-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.navigation:navigation-common-ktx:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/657d1e0642f292901ee305a9ec8b9909/transformed/navigation-common-ktx-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.navigation:navigation-common:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67024c9c6466c468325d10846e261e34/transformed/navigation-common-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.navigation:navigation-common:2.5.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67024c9c6466c468325d10846e261e34/transformed/navigation-common-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/500786bc051776f8cee8acf949fab252/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/500786bc051776f8cee8acf949fab252/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/51a4597bbed62316d46b586d0decee8d/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/51a4597bbed62316d46b586d0decee8d/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/4a72ab6d9c385b1d76dc110ae3f88709/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/4a72ab6d9c385b1d76dc110ae3f88709/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/45ca37f174a8be3a05ccebe0c67c19ee/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/45ca37f174a8be3a05ccebe0c67c19ee/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ea5e72a7f52ec6ebe9e88d25c0d80d41/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ea5e72a7f52ec6ebe9e88d25c0d80d41/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/8b01dce28aff0f34a2f8281cadb426ba/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/8b01dce28aff0f34a2f8281cadb426ba/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/9718ae504ae355913ca5f032a349b0c0/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/9718ae504ae355913ca5f032a349b0c0/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/2416a328a5a2e2fc9381a0e7b579a63a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/2416a328a5a2e2fc9381a0e7b579a63a/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/6f96a3e06c77559a765a48680f29a740/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/6f96a3e06c77559a765a48680f29a740/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/a6bd9523e719fa1270d7b9ba9af3aa66/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/a6bd9523e719fa1270d7b9ba9af3aa66/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/09078fa2f36bafc394437668ac70bfb8/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/09078fa2f36bafc394437668ac70bfb8/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/761faf059865373baed5b89c44908212/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/761faf059865373baed5b89c44908212/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ce7913ee8a43ad0c21af8c1fead944cd/transformed/lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ce7913ee8a43ad0c21af8c1fead944cd/transformed/lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/c13b3978e3109f1d5d5e09bdcfac6a5f/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/c13b3978e3109f1d5d5e09bdcfac6a5f/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/datamatics/.gradle/caches/9.5.1/transforms/0a86e93e9ce99f84a99e740526391237/transformed/activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/datamatics/.gradle/caches/9.5.1/transforms/0a86e93e9ce99f84a99e740526391237/transformed/activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /Users/datamatics/.gradle/caches/9.5.1/transforms/3e2a4d08fccdf891cf68b483f8e488d2/transformed/activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /Users/datamatics/.gradle/caches/9.5.1/transforms/3e2a4d08fccdf891cf68b483f8e488d2/transformed/activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.2] /Users/datamatics/.gradle/caches/9.5.1/transforms/a5a19f9395a1f9b9ce323583c1e09642/transformed/activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] /Users/datamatics/.gradle/caches/9.5.1/transforms/a5a19f9395a1f9b9ce323583c1e09642/transformed/activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/24a0c74ceb8b8390565aeeef2e88db2c/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/24a0c74ceb8b8390565aeeef2e88db2c/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/2563cc802536ffa3f77f9c50ff77ce38/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/2563cc802536ffa3f77f9c50ff77ce38/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/b1c19698bbc274a4372ceea5771a375e/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/b1c19698bbc274a4372ceea5771a375e/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/387ac546e5fe64c18ac57697e989144f/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/387ac546e5fe64c18ac57697e989144f/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/68ce665a749841f1f7fe91086c8ff10c/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/68ce665a749841f1f7fe91086c8ff10c/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67ce3ab2b96d282902b2774a9a0fc26f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67ce3ab2b96d282902b2774a9a0fc26f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/b18ef9ea57f7f4b77abea2aaaabb7507/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/b18ef9ea57f7f4b77abea2aaaabb7507/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/1723a2bdd23c019ecd25967ac3fbd9e1/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/1723a2bdd23c019ecd25967ac3fbd9e1/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/a23021ecb66b2ad8235bd19697423d89/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/a23021ecb66b2ad8235bd19697423d89/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/1ba489f0d8654d1c1239ffe277e62d29/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/1ba489f0d8654d1c1239ffe277e62d29/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/f75b8e56863c3401be75b50299ced732/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/f75b8e56863c3401be75b50299ced732/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/97eb6dd9e1ad92671c7aa39da56cc6e0/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/97eb6dd9e1ad92671c7aa39da56cc6e0/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/118c97876c32d9823d7d1e47baacd6aa/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/118c97876c32d9823d7d1e47baacd6aa/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/76e91f204d0c87eb0191f50744d88a9a/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/76e91f204d0c87eb0191f50744d88a9a/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/daf92ee888771cc0c81511ad6f67e9d0/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/daf92ee888771cc0c81511ad6f67e9d0/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/c48ef3879e37aff049e0bb48638d26e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/c48ef3879e37aff049e0bb48638d26e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/c856e35a04deeda0a1d707977e7c09eb/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/c856e35a04deeda0a1d707977e7c09eb/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.dagger:dagger-lint-aar:2.50] /Users/datamatics/.gradle/caches/9.5.1/transforms/d4f4e552f60b34691d8a8fb10a4c78ba/transformed/dagger-lint-aar-2.50/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.50] /Users/datamatics/.gradle/caches/9.5.1/transforms/d4f4e552f60b34691d8a8fb10a4c78ba/transformed/dagger-lint-aar-2.50/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/cec99c3aea74559488582976c488b514/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/cec99c3aea74559488582976c488b514/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/cec99c3aea74559488582976c488b514/transformed/ui-test-manifest-1.6.1/AndroidManifest.xml:24:13-63
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/7312bfd270d24dd7a42ebbb7ba614e84/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/7312bfd270d24dd7a42ebbb7ba614e84/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/7312bfd270d24dd7a42ebbb7ba614e84/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ea5e72a7f52ec6ebe9e88d25c0d80d41/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ea5e72a7f52ec6ebe9e88d25c0d80d41/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/c48ef3879e37aff049e0bb48638d26e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/c48ef3879e37aff049e0bb48638d26e8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ea5e72a7f52ec6ebe9e88d25c0d80d41/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ea5e72a7f52ec6ebe9e88d25c0d80d41/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/ea5e72a7f52ec6ebe9e88d25c0d80d41/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.sonymusic.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.sonymusic.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67ce3ab2b96d282902b2774a9a0fc26f/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67ce3ab2b96d282902b2774a9a0fc26f/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67ce3ab2b96d282902b2774a9a0fc26f/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67ce3ab2b96d282902b2774a9a0fc26f/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/datamatics/.gradle/caches/9.5.1/transforms/67ce3ab2b96d282902b2774a9a0fc26f/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
