@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.sonymusic.app.core.memory.MemoryManagerTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-07-25T18:40:03" hostname="TJ-MB-108.local" time="1.5">
+<testsuite name="com.sonymusic.app.core.memory.MemoryManagerTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-07-25T18:40:52" hostname="TJ-MB-108.local" time="2.278">
   <properties/>
-  <testcase name="unregisterCallbacks calls context unregisterComponentCallbacks" classname="com.sonymusic.app.core.memory.MemoryManagerTest" time="1.426"/>
-  <testcase name="onTrimMemory TRIM_MEMORY_RUNNING_CRITICAL clears memory cache" classname="com.sonymusic.app.core.memory.MemoryManagerTest" time="0.057"/>
-  <testcase name="onTrimMemory TRIM_MEMORY_MODERATE trims memory cache" classname="com.sonymusic.app.core.memory.MemoryManagerTest" time="0.008"/>
-  <testcase name="registerCallbacks calls context registerComponentCallbacks" classname="com.sonymusic.app.core.memory.MemoryManagerTest" time="0.007"/>
+  <testcase name="unregisterCallbacks calls context unregisterComponentCallbacks" classname="com.sonymusic.app.core.memory.MemoryManagerTest" time="2.226"/>
+  <testcase name="onTrimMemory TRIM_MEMORY_RUNNING_CRITICAL clears memory cache" classname="com.sonymusic.app.core.memory.MemoryManagerTest" time="0.043"/>
+  <testcase name="onTrimMemory TRIM_MEMORY_MODERATE trims memory cache" classname="com.sonymusic.app.core.memory.MemoryManagerTest" time="0.004"/>
+  <testcase name="registerCallbacks calls context registerComponentCallbacks" classname="com.sonymusic.app.core.memory.MemoryManagerTest" time="0.003"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

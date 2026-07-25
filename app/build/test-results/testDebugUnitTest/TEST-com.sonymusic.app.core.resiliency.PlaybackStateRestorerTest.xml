@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.sonymusic.app.core.resiliency.PlaybackStateRestorerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-25T18:40:05" hostname="TJ-MB-108.local" time="0.746">
+<testsuite name="com.sonymusic.app.core.resiliency.PlaybackStateRestorerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-25T18:40:56" hostname="TJ-MB-108.local" time="0.782">
   <properties/>
-  <testcase name="testRestorePlaybackStateLoadsStateAndPausesPlayer" classname="com.sonymusic.app.core.resiliency.PlaybackStateRestorerTest" time="0.725"/>
+  <testcase name="testRestorePlaybackStateLoadsStateAndPausesPlayer" classname="com.sonymusic.app.core.resiliency.PlaybackStateRestorerTest" time="0.763"/>
   <testcase name="testRestorePlaybackStateReturnsNullWhenNoSavedState" classname="com.sonymusic.app.core.resiliency.PlaybackStateRestorerTest" time="0.005"/>
-  <testcase name="testPersistCurrentStateSavesToRepository" classname="com.sonymusic.app.core.resiliency.PlaybackStateRestorerTest" time="0.016"/>
+  <testcase name="testPersistCurrentStateSavesToRepository" classname="com.sonymusic.app.core.resiliency.PlaybackStateRestorerTest" time="0.013"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
