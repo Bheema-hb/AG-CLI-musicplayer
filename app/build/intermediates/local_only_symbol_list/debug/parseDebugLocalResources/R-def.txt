@@ -4,8 +4,10 @@ color black
 color purple_200
 color purple_500
 color purple_700
+color splash_background
 color teal_200
 color teal_700
 color white
 string app_name
+style Theme.App.Starting
 style Theme.SonyMusic
