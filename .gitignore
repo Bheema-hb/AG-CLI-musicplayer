@@ -8,3 +8,9 @@ workspace/Artifacts/
 ingestion/
 .venv/
 .DS_Store
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
