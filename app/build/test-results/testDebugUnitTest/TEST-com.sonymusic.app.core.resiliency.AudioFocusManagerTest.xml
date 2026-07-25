@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sonymusic.app.core.resiliency.AudioFocusManagerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-25T18:30:22" hostname="TJ-MB-108.local" time="0.248">
+  <properties/>
+  <testcase name="testTransientFocusLossAndGainRecovery" classname="com.sonymusic.app.core.resiliency.AudioFocusManagerTest" time="0.236"/>
+  <testcase name="testFocusStateMapping" classname="com.sonymusic.app.core.resiliency.AudioFocusManagerTest" time="0.003"/>
+  <testcase name="testDuckingFocusLoss" classname="com.sonymusic.app.core.resiliency.AudioFocusManagerTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sonymusic.app.presentation.player.visualizer.AudioVisualizerEngineTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-25T18:30:22" hostname="TJ-MB-108.local" time="0.009">
+  <properties/>
+  <testcase name="testSimulatedVisualizerGeneratesEightBars" classname="com.sonymusic.app.presentation.player.visualizer.AudioVisualizerEngineTest" time="0.003"/>
+  <testcase name="testInvalidAudioSessionIdTriggersFallback" classname="com.sonymusic.app.presentation.player.visualizer.AudioVisualizerEngineTest" time="0.006"/>
+  <testcase name="testFallbackReturnsSimulatedData" classname="com.sonymusic.app.presentation.player.visualizer.AudioVisualizerEngineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

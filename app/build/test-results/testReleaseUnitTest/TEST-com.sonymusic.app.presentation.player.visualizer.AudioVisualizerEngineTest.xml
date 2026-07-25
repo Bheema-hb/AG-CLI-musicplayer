@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sonymusic.app.presentation.player.visualizer.AudioVisualizerEngineTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-07-25T18:19:47" hostname="TJ-MB-108.local" time="0.015">
+  <properties/>
+  <testcase name="attachToSession with invalid session ID triggers fallback frequency data" classname="com.sonymusic.app.presentation.player.visualizer.AudioVisualizerEngineTest" time="0.011"/>
+  <testcase name="release resets frequency data and clears engine state" classname="com.sonymusic.app.presentation.player.visualizer.AudioVisualizerEngineTest" time="0.0"/>
+  <testcase name="attachToSession with zero session ID triggers fallback frequency data" classname="com.sonymusic.app.presentation.player.visualizer.AudioVisualizerEngineTest" time="0.0"/>
+  <testcase name="pause resets frequency data to resting state" classname="com.sonymusic.app.presentation.player.visualizer.AudioVisualizerEngineTest" time="0.001"/>
+  <testcase name="initial frequency data contains 8 resting amplitude bands" classname="com.sonymusic.app.presentation.player.visualizer.AudioVisualizerEngineTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
