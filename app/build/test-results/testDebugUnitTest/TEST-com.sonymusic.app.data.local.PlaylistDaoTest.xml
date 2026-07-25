@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sonymusic.app.data.local.PlaylistDaoTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-25T17:49:41" hostname="TJ-MB-108.local" time="25.615">
+  <properties/>
+  <testcase name="testRecentlyPlayedOrderAndIdempotency" classname="com.sonymusic.app.data.local.PlaylistDaoTest" time="25.464"/>
+  <testcase name="testMarkAndRemoveFavorite" classname="com.sonymusic.app.data.local.PlaylistDaoTest" time="0.075"/>
+  <testcase name="testPlaylistCreationAndSongManagement" classname="com.sonymusic.app.data.local.PlaylistDaoTest" time="0.076"/>
+  <system-out><![CDATA[WARNING: No manifest file found at ./AndroidManifest.xml.
+Falling back to the Android OS resources only.
+To remove this warning, annotate your test class with @Config(manifest=Config.NONE).
+]]></system-out>
+  <system-err><![CDATA[No such manifest file: ./AndroidManifest.xml
+]]></system-err>
+</testsuite>
