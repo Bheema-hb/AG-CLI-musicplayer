@@ -2,6 +2,34 @@
 <incidents format="6" by="lint 8.3.2" type="incidents">
 
     <incident
+        id="ExportedService"
+        severity="warning"
+        message="Exported service does not require permission">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set permission"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="permission"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set exported=&quot;false&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="exported"
+                value="false"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="17"
+            column="10"
+            startOffset="709"
+            endLine="17"
+            endColumn="17"
+            endOffset="716"/>
+    </incident>
+
+    <incident
         id="OldTargetApi"
         severity="warning"
         message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
@@ -155,15 +183,114 @@
     <incident
         id="GradleDependency"
         severity="warning"
-        message="A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.4">
+        message="A newer version of androidx.media3:media3-exoplayer than 1.3.1 is available: 1.10.1">
         <location
             file="${:app*projectDir}/build.gradle.kts"
             line="85"
             column="20"
-            startOffset="2213"
+            startOffset="2239"
             endLine="85"
+            endColumn="69"
+            endOffset="2288"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.media3:media3-session than 1.3.1 is available: 1.10.1">
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="86"
+            column="20"
+            startOffset="2309"
+            endLine="86"
+            endColumn="67"
+            endOffset="2356"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.media3:media3-common than 1.3.1 is available: 1.10.1">
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="87"
+            column="20"
+            startOffset="2377"
+            endLine="87"
+            endColumn="66"
+            endOffset="2423"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.guava:guava than 33.0.0-android is available: 33.0.0-jre">
+        <fix-replace
+            description="Change to 33.0.0-jre"
+            family="Update versions"
+            oldString="33.0.0-android"
+            replacement="33.0.0-jre"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="90"
+            column="21"
+            startOffset="2478"
+            endLine="90"
+            endColumn="58"
+            endOffset="2515"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-guava than 1.7.3 is available: 1.9.0">
+        <fix-replace
+            description="Change to 1.9.0"
+            family="Update versions"
+            oldString="1.7.3"
+            replacement="1.9.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="91"
+            column="21"
+            startOffset="2538"
+            endLine="91"
+            endColumn="73"
+            endOffset="2590"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-service than 2.7.0 is available: 2.11.0">
+        <fix-replace
+            description="Change to 2.11.0"
+            family="Update versions"
+            oldString="2.7.0"
+            replacement="2.11.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="94"
+            column="21"
+            startOffset="2639"
+            endLine="94"
+            endColumn="63"
+            endOffset="2681"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.4">
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="98"
+            column="20"
+            startOffset="2749"
+            endLine="98"
             endColumn="61"
-            endOffset="2254"/>
+            endOffset="2790"/>
     </incident>
 
     <incident
@@ -172,12 +299,12 @@
         message="A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.4">
         <location
             file="${:app*projectDir}/build.gradle.kts"
-            line="86"
+            line="99"
             column="20"
-            startOffset="2275"
-            endLine="86"
+            startOffset="2811"
+            endLine="99"
             endColumn="57"
-            endOffset="2312"/>
+            endOffset="2848"/>
     </incident>
 
     <incident
@@ -186,12 +313,31 @@
         message="A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.4">
         <location
             file="${:app*projectDir}/build.gradle.kts"
-            line="87"
+            line="100"
             column="9"
-            startOffset="2322"
-            endLine="87"
+            startOffset="2858"
+            endLine="100"
             endColumn="51"
-            endOffset="2364"/>
+            endOffset="2900"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.7.3 is available: 1.8.0">
+        <fix-replace
+            description="Change to 1.8.0"
+            family="Update versions"
+            oldString="1.7.3"
+            replacement="1.8.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="104"
+            column="25"
+            startOffset="2992"
+            endLine="104"
+            endColumn="76"
+            endOffset="3043"/>
     </incident>
 
     <incident
@@ -205,12 +351,12 @@
             replacement="1.3.0"/>
         <location
             file="${:app*projectDir}/build.gradle.kts"
-            line="91"
+            line="105"
             column="32"
-            startOffset="2463"
-            endLine="91"
+            startOffset="3077"
+            endLine="105"
             endColumn="61"
-            endOffset="2492"/>
+            endOffset="3106"/>
     </incident>
 
     <incident
@@ -224,12 +370,12 @@
             replacement="3.7.0"/>
         <location
             file="${:app*projectDir}/build.gradle.kts"
-            line="92"
+            line="106"
             column="32"
-            startOffset="2526"
-            endLine="92"
+            startOffset="3140"
+            endLine="106"
             endColumn="74"
-            endOffset="2568"/>
+            endOffset="3182"/>
     </incident>
 
 </incidents>

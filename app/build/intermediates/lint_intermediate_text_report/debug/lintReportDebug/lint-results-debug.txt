@@ -41,19 +41,40 @@
 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:81: Warning: A newer version of androidx.hilt:hilt-navigation-compose than 1.1.0 is available: 1.4.0 [GradleDependency]
     implementation("androidx.hilt:hilt-navigation-compose:1.1.0")
                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:85: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.4 [GradleDependency]
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:85: Warning: A newer version of androidx.media3:media3-exoplayer than 1.3.1 is available: 1.10.1 [GradleDependency]
+    implementation("androidx.media3:media3-exoplayer:$media3Version")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:86: Warning: A newer version of androidx.media3:media3-session than 1.3.1 is available: 1.10.1 [GradleDependency]
+    implementation("androidx.media3:media3-session:$media3Version")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:87: Warning: A newer version of androidx.media3:media3-common than 1.3.1 is available: 1.10.1 [GradleDependency]
+    implementation("androidx.media3:media3-common:$media3Version")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:90: Warning: A newer version of com.google.guava:guava than 33.0.0-android is available: 33.0.0-jre [GradleDependency]
+    implementation("com.google.guava:guava:33.0.0-android")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:91: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-guava than 1.7.3 is available: 1.9.0 [GradleDependency]
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-guava:1.7.3")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:94: Warning: A newer version of androidx.lifecycle:lifecycle-service than 2.7.0 is available: 2.11.0 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-service:2.7.0")
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:98: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.4 [GradleDependency]
     implementation("androidx.room:room-runtime:$roomVersion")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:86: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.4 [GradleDependency]
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:99: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.4 [GradleDependency]
     implementation("androidx.room:room-ktx:$roomVersion")
                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:87: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.4 [GradleDependency]
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:100: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.4 [GradleDependency]
     ksp("androidx.room:room-compiler:$roomVersion")
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:91: Warning: A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0 [GradleDependency]
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:104: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.7.3 is available: 1.8.0 [GradleDependency]
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.7.3")
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:105: Warning: A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0 [GradleDependency]
     androidTestImplementation("androidx.test.ext:junit:1.1.5")
                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:92: Warning: A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0 [GradleDependency]
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build.gradle.kts:106: Warning: A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0 [GradleDependency]
     androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -63,6 +84,18 @@
    are cases where you deliberately want to stick with an older version.
    However, you may simply not be aware that a more recent version is
    available, and that is what this lint check helps find.
+
+/Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/AndroidManifest.xml:17: Warning: Exported service does not require permission [ExportedService]
+        <service
+         ~~~~~~~
+
+   Explanation for issues of type "ExportedService":
+   Exported services (services which either set exported=true or contain an
+   intent-filter and do not specify exported=false) should define a permission
+   that an entity must have in order to launch the service or bind to it.
+   Without this, any application can use this service.
+
+   https://goo.gle/ExportedService
 
 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/res/values/colors.xml:3: Warning: The resource R.color.purple_200 appears to be unused [UnusedResources]
     <color name="purple_200">#FFBB86FC</color>
@@ -100,4 +133,4 @@
    lint.unused-resources.exclude-tests =true.
    ,
 
-0 errors, 20 warnings
+0 errors, 28 warnings

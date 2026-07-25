@@ -1,6 +1,8 @@
 package com.sonymusic.app;
 
 import com.sonymusic.app.di.AppModule;
+import com.sonymusic.app.di.ServiceModule;
+import com.sonymusic.app.service.MusicPlaybackService_GeneratedInjector;
 import dagger.Binds;
 import dagger.Component;
 import dagger.Module;
@@ -128,6 +130,7 @@ public final class SonyMusicApplication_HiltComponents {
           AppModule.class,
           ApplicationContextModule.class,
           HiltWrapper_FragmentGetContextFix_FragmentGetContextFixModule.class,
+          ServiceModule.class,
           ActivityRetainedCBuilderModule.class,
           ServiceCBuilderModule.class
       }
@@ -143,7 +146,8 @@ public final class SonyMusicApplication_HiltComponents {
 
   @Subcomponent
   @ServiceScoped
-  public abstract static class ServiceC implements ServiceComponent,
+  public abstract static class ServiceC implements MusicPlaybackService_GeneratedInjector,
+      ServiceComponent,
       GeneratedComponent {
     @Subcomponent.Builder
     abstract interface Builder extends ServiceComponentBuilder {

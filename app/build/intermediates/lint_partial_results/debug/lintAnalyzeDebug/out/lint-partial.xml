@@ -5,6 +5,9 @@
                 <entry
                     name="com.sonymusic.app.MainActivity"
                     boolean="true"/>
+                <entry
+                    name="com.sonymusic.app.service.MusicPlaybackService"
+                    boolean="true"/>
             </map>
     </map>
     <map id="UnusedResources">

@@ -26,6 +26,6 @@
       type="INSTRUMENTATION_TEST"
       applicationId="com.sonymusic.app.test"
       generatedResourceFolders="build/generated/res/resValues/androidTest/debug"
-      desugaredMethodsFiles="/Users/datamatics/.gradle/caches/9.5.1/transforms/c060d0456a9243207dec10cfeb054c8e/transformed/D8BackportedDesugaredMethods.txt">
+      desugaredMethodsFiles="/Users/datamatics/.gradle/caches/transforms-3/7aeb995e7a18f622d6943c308e6c5b7c/transformed/D8BackportedDesugaredMethods.txt">
   </artifact>
 </variant>
