@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sonymusic.app.presentation.library.LibraryViewModelTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-07-25T18:02:07" hostname="TJ-MB-108.local" time="0.844">
+  <properties/>
+  <testcase name="albums and artists are correctly categorized from songs" classname="com.sonymusic.app.presentation.library.LibraryViewModelTest" time="0.665"/>
+  <testcase name="tab selection updates selectedTab in uiState" classname="com.sonymusic.app.presentation.library.LibraryViewModelTest" time="0.025"/>
+  <testcase name="clearing search query restores full song list" classname="com.sonymusic.app.presentation.library.LibraryViewModelTest" time="0.036"/>
+  <testcase name="initial uiState contains all songs and correct tab" classname="com.sonymusic.app.presentation.library.LibraryViewModelTest" time="0.021"/>
+  <testcase name="search query filters songs by title, artist, or album after 300ms debounce" classname="com.sonymusic.app.presentation.library.LibraryViewModelTest" time="0.027"/>
+  <testcase name="createPlaylist invokes repository createPlaylist" classname="com.sonymusic.app.presentation.library.LibraryViewModelTest" time="0.037"/>
+  <testcase name="toggleFavorite toggles favorite status in repository" classname="com.sonymusic.app.presentation.library.LibraryViewModelTest" time="0.026"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

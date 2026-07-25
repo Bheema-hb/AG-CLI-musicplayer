@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.sonymusic.app-mergeDebugResources-57:/values-uk/values-uk.xml",
+            "outputFile": "com.sonymusic.app-mergeDebugResources-61:/values-uk/values-uk.xml",
             "map": [
                 {
                     "source": "/Users/datamatics/.gradle/caches/transforms-3/863ee830440728c0e4044e19774acd3b/transformed/ui-release/res/values-uk/values-uk.xml",

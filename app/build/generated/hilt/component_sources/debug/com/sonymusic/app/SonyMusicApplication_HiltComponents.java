@@ -3,6 +3,7 @@ package com.sonymusic.app;
 import com.sonymusic.app.di.AppModule;
 import com.sonymusic.app.di.DatabaseModule;
 import com.sonymusic.app.di.RepositoryModule;
+import com.sonymusic.app.presentation.library.LibraryViewModel_HiltModules;
 import dagger.Binds;
 import dagger.Component;
 import dagger.Module;
@@ -158,6 +159,7 @@ public final class SonyMusicApplication_HiltComponents {
       modules = {
           HiltWrapper_ActivityRetainedComponentManager_LifecycleModule.class,
           HiltWrapper_SavedStateHandleModule.class,
+          LibraryViewModel_HiltModules.KeyModule.class,
           ActivityCBuilderModule.class,
           ViewModelCBuilderModule.class
       }
@@ -194,7 +196,10 @@ public final class SonyMusicApplication_HiltComponents {
   }
 
   @Subcomponent(
-      modules = HiltWrapper_HiltViewModelFactory_ViewModelModule.class
+      modules = {
+          HiltWrapper_HiltViewModelFactory_ViewModelModule.class,
+          LibraryViewModel_HiltModules.BindsModule.class
+      }
   )
   @ViewModelScoped
   public abstract static class ViewModelC implements ViewModelComponent,
