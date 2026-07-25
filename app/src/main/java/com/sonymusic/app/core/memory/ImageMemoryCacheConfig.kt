@@ -20,7 +20,6 @@ object ImageMemoryCacheConfig {
             .memoryCache {
                 MemoryCache.Builder(context)
                     .maxSizePercent(MAX_HEAP_MEMORY_PERCENTAGE)
-                    .strongToWeakMemoryCacheThreshold(MAX_HEAP_MEMORY_PERCENTAGE)
                     .build()
             }
             .diskCache {
