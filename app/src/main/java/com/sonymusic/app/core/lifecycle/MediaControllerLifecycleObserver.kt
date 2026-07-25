@@ -30,7 +30,9 @@ class MediaControllerLifecycleObserver @Inject constructor() : DefaultLifecycleO
 
     override fun onDestroy(owner: LifecycleOwner) {
         releaseActiveController()
-        owner.lifecycle.removeObserver(this)
+        runCatching {
+            owner.lifecycle?.removeObserver(this)
+        }
     }
 
     @Synchronized

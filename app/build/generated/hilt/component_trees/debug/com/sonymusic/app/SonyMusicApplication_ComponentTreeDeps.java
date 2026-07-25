@@ -20,6 +20,7 @@ import dagger.hilt.processor.internal.definecomponent.codegen._dagger_hilt_compo
 import hilt_aggregated_deps._com_sonymusic_app_MainActivity_GeneratedInjector;
 import hilt_aggregated_deps._com_sonymusic_app_SonyMusicApplication_GeneratedInjector;
 import hilt_aggregated_deps._com_sonymusic_app_di_AppModule;
+import hilt_aggregated_deps._com_sonymusic_app_di_MemoryModule;
 import hilt_aggregated_deps._com_sonymusic_app_di_ResiliencyModule;
 import hilt_aggregated_deps._dagger_hilt_android_flags_FragmentGetContextFix_FragmentGetContextFixEntryPoint;
 import hilt_aggregated_deps._dagger_hilt_android_flags_HiltWrapper_FragmentGetContextFix_FragmentGetContextFixModule;
@@ -64,6 +65,7 @@ import hilt_aggregated_deps._dagger_hilt_android_internal_modules_HiltWrapper_Ac
         _com_sonymusic_app_MainActivity_GeneratedInjector.class,
         _com_sonymusic_app_SonyMusicApplication_GeneratedInjector.class,
         _com_sonymusic_app_di_AppModule.class,
+        _com_sonymusic_app_di_MemoryModule.class,
         _com_sonymusic_app_di_ResiliencyModule.class,
         _dagger_hilt_android_flags_FragmentGetContextFix_FragmentGetContextFixEntryPoint.class,
         _dagger_hilt_android_flags_HiltWrapper_FragmentGetContextFix_FragmentGetContextFixModule.class,

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sonymusic.app.core.memory.VisualizerMemoryGuardTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-25T18:40:04" hostname="TJ-MB-108.local" time="0.044">
+  <properties/>
+  <testcase name="release clears state safely" classname="com.sonymusic.app.core.memory.VisualizerMemoryGuardTest" time="0.001"/>
+  <testcase name="processFftToBands processes raw FFT byte array into float bands" classname="com.sonymusic.app.core.memory.VisualizerMemoryGuardTest" time="0.035"/>
+  <testcase name="initialize returns false when audioSessionId is invalid" classname="com.sonymusic.app.core.memory.VisualizerMemoryGuardTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

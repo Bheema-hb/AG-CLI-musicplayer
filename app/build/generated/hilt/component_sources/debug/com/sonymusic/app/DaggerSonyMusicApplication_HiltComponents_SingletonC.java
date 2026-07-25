@@ -6,8 +6,14 @@ import android.view.View;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.SavedStateHandle;
 import androidx.lifecycle.ViewModel;
+import coil.ImageLoader;
 import com.google.common.collect.ImmutableMap;
 import com.google.common.collect.ImmutableSet;
+import com.sonymusic.app.core.lifecycle.AppLifecycleObserver;
+import com.sonymusic.app.core.memory.MemoryManager;
+import com.sonymusic.app.di.MemoryModule_ProvideAppLifecycleObserverFactory;
+import com.sonymusic.app.di.MemoryModule_ProvideImageLoaderFactory;
+import com.sonymusic.app.di.MemoryModule_ProvideMemoryManagerFactory;
 import dagger.hilt.android.ActivityRetainedLifecycle;
 import dagger.hilt.android.ViewModelLifecycle;
 import dagger.hilt.android.internal.builders.ActivityComponentBuilder;
@@ -22,6 +28,7 @@ import dagger.hilt.android.internal.lifecycle.DefaultViewModelFactories_Internal
 import dagger.hilt.android.internal.managers.ActivityRetainedComponentManager_LifecycleModule_ProvideActivityRetainedLifecycleFactory;
 import dagger.hilt.android.internal.managers.SavedStateHandleHolder;
 import dagger.hilt.android.internal.modules.ApplicationContextModule;
+import dagger.hilt.android.internal.modules.ApplicationContextModule_ProvideContextFactory;
 import dagger.internal.DaggerGenerated;
 import dagger.internal.DoubleCheck;
 import dagger.internal.Preconditions;
@@ -49,25 +56,20 @@ public final class DaggerSonyMusicApplication_HiltComponents_SingletonC {
     return new Builder();
   }
 
-  public static SonyMusicApplication_HiltComponents.SingletonC create() {
-    return new Builder().build();
-  }
-
   public static final class Builder {
+    private ApplicationContextModule applicationContextModule;
+
     private Builder() {
     }
 
-    /**
-     * @deprecated This module is declared, but an instance is not used in the component. This method is a no-op. For more, see https://dagger.dev/unused-modules.
-     */
-    @Deprecated
     public Builder applicationContextModule(ApplicationContextModule applicationContextModule) {
-      Preconditions.checkNotNull(applicationContextModule);
+      this.applicationContextModule = Preconditions.checkNotNull(applicationContextModule);
       return this;
     }
 
     public SonyMusicApplication_HiltComponents.SingletonC build() {
-      return new SingletonCImpl();
+      Preconditions.checkBuilderRequirement(applicationContextModule, ApplicationContextModule.class);
+      return new SingletonCImpl(applicationContextModule);
     }
   }
 
@@ -482,15 +484,32 @@ public final class DaggerSonyMusicApplication_HiltComponents_SingletonC {
   }
 
   private static final class SingletonCImpl extends SonyMusicApplication_HiltComponents.SingletonC {
+    private final ApplicationContextModule applicationContextModule;
+
     private final SingletonCImpl singletonCImpl = this;
 
-    private SingletonCImpl() {
+    private dagger.internal.Provider<ImageLoader> provideImageLoaderProvider;
 
+    private dagger.internal.Provider<MemoryManager> provideMemoryManagerProvider;
 
+    private dagger.internal.Provider<AppLifecycleObserver> provideAppLifecycleObserverProvider;
+
+    private SingletonCImpl(ApplicationContextModule applicationContextModuleParam) {
+      this.applicationContextModule = applicationContextModuleParam;
+      initialize(applicationContextModuleParam);
+
+    }
+
+    @SuppressWarnings("unchecked")
+    private void initialize(final ApplicationContextModule applicationContextModuleParam) {
+      this.provideImageLoaderProvider = DoubleCheck.provider(new SwitchingProvider<ImageLoader>(singletonCImpl, 1));
+      this.provideMemoryManagerProvider = DoubleCheck.provider(new SwitchingProvider<MemoryManager>(singletonCImpl, 0));
+      this.provideAppLifecycleObserverProvider = DoubleCheck.provider(new SwitchingProvider<AppLifecycleObserver>(singletonCImpl, 2));
     }
 
     @Override
     public void injectSonyMusicApplication(SonyMusicApplication sonyMusicApplication) {
+      injectSonyMusicApplication2(sonyMusicApplication);
     }
 
     @Override
@@ -506,6 +525,40 @@ public final class DaggerSonyMusicApplication_HiltComponents_SingletonC {
     @Override
     public ServiceComponentBuilder serviceComponentBuilder() {
       return new ServiceCBuilder(singletonCImpl);
+    }
+
+    private SonyMusicApplication injectSonyMusicApplication2(SonyMusicApplication instance) {
+      SonyMusicApplication_MembersInjector.injectMemoryManager(instance, provideMemoryManagerProvider.get());
+      SonyMusicApplication_MembersInjector.injectAppLifecycleObserver(instance, provideAppLifecycleObserverProvider.get());
+      return instance;
+    }
+
+    private static final class SwitchingProvider<T> implements dagger.internal.Provider<T> {
+      private final SingletonCImpl singletonCImpl;
+
+      private final int id;
+
+      SwitchingProvider(SingletonCImpl singletonCImpl, int id) {
+        this.singletonCImpl = singletonCImpl;
+        this.id = id;
+      }
+
+      @SuppressWarnings("unchecked")
+      @Override
+      public T get() {
+        switch (id) {
+          case 0: // com.sonymusic.app.core.memory.MemoryManager 
+          return (T) MemoryModule_ProvideMemoryManagerFactory.provideMemoryManager(ApplicationContextModule_ProvideContextFactory.provideContext(singletonCImpl.applicationContextModule), singletonCImpl.provideImageLoaderProvider.get());
+
+          case 1: // coil.ImageLoader 
+          return (T) MemoryModule_ProvideImageLoaderFactory.provideImageLoader(ApplicationContextModule_ProvideContextFactory.provideContext(singletonCImpl.applicationContextModule));
+
+          case 2: // com.sonymusic.app.core.lifecycle.AppLifecycleObserver 
+          return (T) MemoryModule_ProvideAppLifecycleObserverFactory.provideAppLifecycleObserver();
+
+          default: throw new AssertionError(id);
+        }
+      }
     }
   }
 }
