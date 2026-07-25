@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.sonymusic.app.presentation.player.PlayerViewModelTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-07-25T18:15:03" hostname="TJ-MB-108.local" time="0.387">
+  <properties/>
+  <testcase name="toggleFavorite_togglesFavoriteState" classname="com.sonymusic.app.presentation.player.PlayerViewModelTest" time="0.371"/>
+  <testcase name="togglePlayPause_togglesPlayback" classname="com.sonymusic.app.presentation.player.PlayerViewModelTest" time="0.005"/>
+  <testcase name="seekTo_updatesPlaybackPosition" classname="com.sonymusic.app.presentation.player.PlayerViewModelTest" time="0.005"/>
+  <testcase name="observePlaybackState_updatesUiState" classname="com.sonymusic.app.presentation.player.PlayerViewModelTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,61 +1,64 @@
-com.sonymusic.app-ui-geometry-release-0 /Users/datamatics/.gradle/caches/9.5.1/transforms/02a526fdc31437070e9e29fb0eb7b976/transformed/ui-geometry-release/res
-com.sonymusic.app-lifecycle-runtime-2.7.0-1 /Users/datamatics/.gradle/caches/9.5.1/transforms/09078fa2f36bafc394437668ac70bfb8/transformed/lifecycle-runtime-2.7.0/res
-com.sonymusic.app-fragment-1.5.1-2 /Users/datamatics/.gradle/caches/9.5.1/transforms/09b82d1a13c765674293880d62d06deb/transformed/fragment-1.5.1/res
-com.sonymusic.app-activity-ktx-1.8.2-3 /Users/datamatics/.gradle/caches/9.5.1/transforms/0a86e93e9ce99f84a99e740526391237/transformed/activity-ktx-1.8.2/res
-com.sonymusic.app-profileinstaller-1.3.0-4 /Users/datamatics/.gradle/caches/9.5.1/transforms/12f7e86c14988bb2cc499625e98e2f22/transformed/profileinstaller-1.3.0/res
-com.sonymusic.app-sqlite-framework-2.4.0-5 /Users/datamatics/.gradle/caches/9.5.1/transforms/1723a2bdd23c019ecd25967ac3fbd9e1/transformed/sqlite-framework-2.4.0/res
-com.sonymusic.app-runtime-saveable-release-6 /Users/datamatics/.gradle/caches/9.5.1/transforms/1ba489f0d8654d1c1239ffe277e62d29/transformed/runtime-saveable-release/res
-com.sonymusic.app-navigation-compose-2.5.1-7 /Users/datamatics/.gradle/caches/9.5.1/transforms/209b6a0cb0101f38346876b5209b2e67/transformed/navigation-compose-2.5.1/res
-com.sonymusic.app-animation-core-release-8 /Users/datamatics/.gradle/caches/9.5.1/transforms/23cdcfd58f70048b57aca3fb167668f7/transformed/animation-core-release/res
-com.sonymusic.app-lifecycle-viewmodel-2.7.0-9 /Users/datamatics/.gradle/caches/9.5.1/transforms/2416a328a5a2e2fc9381a0e7b579a63a/transformed/lifecycle-viewmodel-2.7.0/res
-com.sonymusic.app-ui-text-release-10 /Users/datamatics/.gradle/caches/9.5.1/transforms/2a4511b6c946272d5515c2e48a2fa05b/transformed/ui-text-release/res
-com.sonymusic.app-ui-tooling-data-release-11 /Users/datamatics/.gradle/caches/9.5.1/transforms/2f6f35fe352126c3064d6aaa08dc3339/transformed/ui-tooling-data-release/res
-com.sonymusic.app-customview-poolingcontainer-1.0.0-12 /Users/datamatics/.gradle/caches/9.5.1/transforms/387ac546e5fe64c18ac57697e989144f/transformed/customview-poolingcontainer-1.0.0/res
-com.sonymusic.app-activity-compose-1.8.2-13 /Users/datamatics/.gradle/caches/9.5.1/transforms/3e2a4d08fccdf891cf68b483f8e488d2/transformed/activity-compose-1.8.2/res
-com.sonymusic.app-material-ripple-release-14 /Users/datamatics/.gradle/caches/9.5.1/transforms/3ead100ad4baa5aaad6640333f0f97a3/transformed/material-ripple-release/res
-com.sonymusic.app-lifecycle-livedata-core-ktx-2.7.0-15 /Users/datamatics/.gradle/caches/9.5.1/transforms/45ca37f174a8be3a05ccebe0c67c19ee/transformed/lifecycle-livedata-core-ktx-2.7.0/res
-com.sonymusic.app-savedstate-ktx-1.2.1-16 /Users/datamatics/.gradle/caches/9.5.1/transforms/500786bc051776f8cee8acf949fab252/transformed/savedstate-ktx-1.2.1/res
-com.sonymusic.app-savedstate-1.2.1-17 /Users/datamatics/.gradle/caches/9.5.1/transforms/51a4597bbed62316d46b586d0decee8d/transformed/savedstate-1.2.1/res
-com.sonymusic.app-navigation-common-ktx-2.5.1-18 /Users/datamatics/.gradle/caches/9.5.1/transforms/657d1e0642f292901ee305a9ec8b9909/transformed/navigation-common-ktx-2.5.1/res
-com.sonymusic.app-hilt-navigation-compose-1.1.0-19 /Users/datamatics/.gradle/caches/9.5.1/transforms/6673a7740876c943f7f3202b1eb30541/transformed/hilt-navigation-compose-1.1.0/res
-com.sonymusic.app-navigation-common-2.5.1-20 /Users/datamatics/.gradle/caches/9.5.1/transforms/67024c9c6466c468325d10846e261e34/transformed/navigation-common-2.5.1/res
-com.sonymusic.app-room-runtime-2.6.1-21 /Users/datamatics/.gradle/caches/9.5.1/transforms/67ce3ab2b96d282902b2774a9a0fc26f/transformed/room-runtime-2.6.1/res
-com.sonymusic.app-emoji2-1.3.0-22 /Users/datamatics/.gradle/caches/9.5.1/transforms/687ead6fdcde8b930b30fc71f34abab8/transformed/emoji2-1.3.0/res
-com.sonymusic.app-core-ktx-1.12.0-23 /Users/datamatics/.gradle/caches/9.5.1/transforms/68ce665a749841f1f7fe91086c8ff10c/transformed/core-ktx-1.12.0/res
-com.sonymusic.app-ui-util-release-24 /Users/datamatics/.gradle/caches/9.5.1/transforms/6e083c711a5377e4eafd954e1c38fac1/transformed/ui-util-release/res
-com.sonymusic.app-ui-tooling-preview-release-25 /Users/datamatics/.gradle/caches/9.5.1/transforms/6f7c01ae2b4f56f2f5d63700b48f24c3/transformed/ui-tooling-preview-release/res
-com.sonymusic.app-lifecycle-viewmodel-savedstate-2.7.0-26 /Users/datamatics/.gradle/caches/9.5.1/transforms/6f96a3e06c77559a765a48680f29a740/transformed/lifecycle-viewmodel-savedstate-2.7.0/res
-com.sonymusic.app-ui-tooling-release-27 /Users/datamatics/.gradle/caches/9.5.1/transforms/7312bfd270d24dd7a42ebbb7ba614e84/transformed/ui-tooling-release/res
-com.sonymusic.app-lifecycle-runtime-ktx-2.7.0-28 /Users/datamatics/.gradle/caches/9.5.1/transforms/761faf059865373baed5b89c44908212/transformed/lifecycle-runtime-ktx-2.7.0/res
-com.sonymusic.app-core-runtime-2.2.0-29 /Users/datamatics/.gradle/caches/9.5.1/transforms/76e91f204d0c87eb0191f50744d88a9a/transformed/core-runtime-2.2.0/res
-com.sonymusic.app-ui-unit-release-30 /Users/datamatics/.gradle/caches/9.5.1/transforms/79056c6107b8a1f5a3e85316e236f66f/transformed/ui-unit-release/res
-com.sonymusic.app-lifecycle-livedata-2.7.0-31 /Users/datamatics/.gradle/caches/9.5.1/transforms/8b01dce28aff0f34a2f8281cadb426ba/transformed/lifecycle-livedata-2.7.0/res
-com.sonymusic.app-lifecycle-livedata-core-2.7.0-32 /Users/datamatics/.gradle/caches/9.5.1/transforms/9718ae504ae355913ca5f032a349b0c0/transformed/lifecycle-livedata-core-2.7.0/res
-com.sonymusic.app-annotation-experimental-1.4.0-33 /Users/datamatics/.gradle/caches/9.5.1/transforms/97eb6dd9e1ad92671c7aa39da56cc6e0/transformed/annotation-experimental-1.4.0/res
-com.sonymusic.app-animation-release-34 /Users/datamatics/.gradle/caches/9.5.1/transforms/9df5e6ebefec7c50714a9b7415fd2ac8/transformed/animation-release/res
-com.sonymusic.app-navigation-runtime-2.5.1-35 /Users/datamatics/.gradle/caches/9.5.1/transforms/9fbbaf7e99f366c37d231e3073fddf48/transformed/navigation-runtime-2.5.1/res
-com.sonymusic.app-foundation-release-36 /Users/datamatics/.gradle/caches/9.5.1/transforms/a0b6d15e04fafb1933488ac40f1fd7e0/transformed/foundation-release/res
-com.sonymusic.app-sqlite-2.4.0-37 /Users/datamatics/.gradle/caches/9.5.1/transforms/a23021ecb66b2ad8235bd19697423d89/transformed/sqlite-2.4.0/res
-com.sonymusic.app-activity-1.8.2-38 /Users/datamatics/.gradle/caches/9.5.1/transforms/a5a19f9395a1f9b9ce323583c1e09642/transformed/activity-1.8.2/res
-com.sonymusic.app-lifecycle-viewmodel-ktx-2.7.0-39 /Users/datamatics/.gradle/caches/9.5.1/transforms/a6bd9523e719fa1270d7b9ba9af3aa66/transformed/lifecycle-viewmodel-ktx-2.7.0/res
-com.sonymusic.app-room-ktx-2.6.1-40 /Users/datamatics/.gradle/caches/9.5.1/transforms/b18ef9ea57f7f4b77abea2aaaabb7507/transformed/room-ktx-2.6.1/res
-com.sonymusic.app-ui-graphics-release-41 /Users/datamatics/.gradle/caches/9.5.1/transforms/b2ce51c39bc818f47d748efda34ced52/transformed/ui-graphics-release/res
-com.sonymusic.app-hilt-navigation-1.1.0-42 /Users/datamatics/.gradle/caches/9.5.1/transforms/b42beb4c24aa99a455e475c68e9946e5/transformed/hilt-navigation-1.1.0/res
-com.sonymusic.app-ui-release-43 /Users/datamatics/.gradle/caches/9.5.1/transforms/c13b3978e3109f1d5d5e09bdcfac6a5f/transformed/ui-release/res
-com.sonymusic.app-startup-runtime-1.1.1-44 /Users/datamatics/.gradle/caches/9.5.1/transforms/c48ef3879e37aff049e0bb48638d26e8/transformed/startup-runtime-1.1.1/res
-com.sonymusic.app-material-icons-core-release-45 /Users/datamatics/.gradle/caches/9.5.1/transforms/cc77874af23eba5de0c7be377059157d/transformed/material-icons-core-release/res
-com.sonymusic.app-lifecycle-viewmodel-compose-2.7.0-46 /Users/datamatics/.gradle/caches/9.5.1/transforms/ce7913ee8a43ad0c21af8c1fead944cd/transformed/lifecycle-viewmodel-compose-2.7.0/res
-com.sonymusic.app-ui-test-manifest-1.6.1-47 /Users/datamatics/.gradle/caches/9.5.1/transforms/cec99c3aea74559488582976c488b514/transformed/ui-test-manifest-1.6.1/res
-com.sonymusic.app-foundation-layout-release-48 /Users/datamatics/.gradle/caches/9.5.1/transforms/ced68b1b4472be982cbe894328cc0480/transformed/foundation-layout-release/res
-com.sonymusic.app-core-1.12.0-49 /Users/datamatics/.gradle/caches/9.5.1/transforms/e0dad1997614c3e1588817915cf643eb/transformed/core-1.12.0/res
-com.sonymusic.app-navigation-runtime-ktx-2.5.1-50 /Users/datamatics/.gradle/caches/9.5.1/transforms/e21c2ca77e2a0c93fea22ee2a5e22604/transformed/navigation-runtime-ktx-2.5.1/res
-com.sonymusic.app-material-release-51 /Users/datamatics/.gradle/caches/9.5.1/transforms/e9be369dbc3779e77bb18619fb5218f8/transformed/material-release/res
-com.sonymusic.app-lifecycle-process-2.7.0-52 /Users/datamatics/.gradle/caches/9.5.1/transforms/ea5e72a7f52ec6ebe9e88d25c0d80d41/transformed/lifecycle-process-2.7.0/res
-com.sonymusic.app-material3-release-53 /Users/datamatics/.gradle/caches/9.5.1/transforms/ed76656641fecd92f6c8583e8b6831ce/transformed/material3-release/res
-com.sonymusic.app-runtime-release-54 /Users/datamatics/.gradle/caches/9.5.1/transforms/f75b8e56863c3401be75b50299ced732/transformed/runtime-release/res
-com.sonymusic.app-resValues-55 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build/generated/res/resValues/debug
-com.sonymusic.app-packageDebugResources-56 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
-com.sonymusic.app-packageDebugResources-57 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
-com.sonymusic.app-debug-58 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build/intermediates/merged_res/debug/mergeDebugResources
-com.sonymusic.app-debug-59 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/debug/res
-com.sonymusic.app-main-60 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/res
+com.sonymusic.app-lifecycle-viewmodel-savedstate-2.7.0-0 /Users/datamatics/.gradle/caches/transforms-3/0ce6332f652750c25feb989e583eda1c/transformed/lifecycle-viewmodel-savedstate-2.7.0/res
+com.sonymusic.app-activity-1.8.2-1 /Users/datamatics/.gradle/caches/transforms-3/145e23e7f8f4dd4cc951f7eb80faae15/transformed/activity-1.8.2/res
+com.sonymusic.app-ui-tooling-preview-release-2 /Users/datamatics/.gradle/caches/transforms-3/15655cdb24d31b20e68fb0f0b1346a8e/transformed/ui-tooling-preview-release/res
+com.sonymusic.app-material-icons-extended-release-3 /Users/datamatics/.gradle/caches/transforms-3/1611d3a718b8ac542546752a2f74bfce/transformed/material-icons-extended-release/res
+com.sonymusic.app-room-ktx-2.6.1-4 /Users/datamatics/.gradle/caches/transforms-3/21bad37b536f9bf22af4940a1bf0aa90/transformed/room-ktx-2.6.1/res
+com.sonymusic.app-material-icons-core-release-5 /Users/datamatics/.gradle/caches/transforms-3/261e9769378579a0c25d6d6bb41fb137/transformed/material-icons-core-release/res
+com.sonymusic.app-startup-runtime-1.1.1-6 /Users/datamatics/.gradle/caches/transforms-3/26b5e1d9aeba05f870fe29b4c3cc03fc/transformed/startup-runtime-1.1.1/res
+com.sonymusic.app-sqlite-framework-2.4.0-7 /Users/datamatics/.gradle/caches/transforms-3/2a12cc3054767f0fcbf80a9bdd4a8e5d/transformed/sqlite-framework-2.4.0/res
+com.sonymusic.app-lifecycle-viewmodel-ktx-2.7.0-8 /Users/datamatics/.gradle/caches/transforms-3/2a7b489f7cd128f071b9d98422d6f30f/transformed/lifecycle-viewmodel-ktx-2.7.0/res
+com.sonymusic.app-navigation-common-ktx-2.7.7-9 /Users/datamatics/.gradle/caches/transforms-3/2d495da21b73d0c0141586d5d42f570f/transformed/navigation-common-ktx-2.7.7/res
+com.sonymusic.app-lifecycle-viewmodel-2.7.0-10 /Users/datamatics/.gradle/caches/transforms-3/36e608cb110bd44ebffa51d6c1513708/transformed/lifecycle-viewmodel-2.7.0/res
+com.sonymusic.app-foundation-layout-release-11 /Users/datamatics/.gradle/caches/transforms-3/3cfda31d715737d1a25eabab5211dde5/transformed/foundation-layout-release/res
+com.sonymusic.app-material3-release-12 /Users/datamatics/.gradle/caches/transforms-3/3e6dea236d612258e4f60c63d085585c/transformed/material3-release/res
+com.sonymusic.app-core-ktx-1.12.0-13 /Users/datamatics/.gradle/caches/transforms-3/40f5e7dd3d2f99a7666e63cd7ee88f20/transformed/core-ktx-1.12.0/res
+com.sonymusic.app-runtime-saveable-release-14 /Users/datamatics/.gradle/caches/transforms-3/4bfd78810850726f61982d562bc3e0a0/transformed/runtime-saveable-release/res
+com.sonymusic.app-profileinstaller-1.3.1-15 /Users/datamatics/.gradle/caches/transforms-3/4c4fb052461bea55b4fed044bff0879d/transformed/profileinstaller-1.3.1/res
+com.sonymusic.app-core-runtime-2.2.0-16 /Users/datamatics/.gradle/caches/transforms-3/51eb73156c72f73336ae44fbd0c38870/transformed/core-runtime-2.2.0/res
+com.sonymusic.app-lifecycle-livedata-core-2.7.0-17 /Users/datamatics/.gradle/caches/transforms-3/527576d05c57bb0cc2bab62236633a7f/transformed/lifecycle-livedata-core-2.7.0/res
+com.sonymusic.app-customview-poolingcontainer-1.0.0-18 /Users/datamatics/.gradle/caches/transforms-3/5b867902fdce88aefced8d5edad0f79e/transformed/customview-poolingcontainer-1.0.0/res
+com.sonymusic.app-navigation-runtime-ktx-2.7.7-19 /Users/datamatics/.gradle/caches/transforms-3/5ef8f6e4a05f843110933327bf85ffc0/transformed/navigation-runtime-ktx-2.7.7/res
+com.sonymusic.app-ui-tooling-release-20 /Users/datamatics/.gradle/caches/transforms-3/6068167c708f9f12dc258c86186192ff/transformed/ui-tooling-release/res
+com.sonymusic.app-ui-tooling-data-release-21 /Users/datamatics/.gradle/caches/transforms-3/62e50a28bb1d59aa158a91715bb13317/transformed/ui-tooling-data-release/res
+com.sonymusic.app-hilt-navigation-1.1.0-22 /Users/datamatics/.gradle/caches/transforms-3/65aa6dce681d8fdf5b64b25b8843a450/transformed/hilt-navigation-1.1.0/res
+com.sonymusic.app-coil-base-2.6.0-23 /Users/datamatics/.gradle/caches/transforms-3/66383ecfb4d79e6ce3ee395cbd3aa1c7/transformed/coil-base-2.6.0/res
+com.sonymusic.app-room-runtime-2.6.1-24 /Users/datamatics/.gradle/caches/transforms-3/6c3b05bec10f080d30ca1dd8b2916306/transformed/room-runtime-2.6.1/res
+com.sonymusic.app-navigation-compose-2.7.7-25 /Users/datamatics/.gradle/caches/transforms-3/7593683315d4f8e55f4ac420250b2cfc/transformed/navigation-compose-2.7.7/res
+com.sonymusic.app-emoji2-1.3.0-26 /Users/datamatics/.gradle/caches/transforms-3/7abe0b919c1a70a104af2de329ad6e69/transformed/emoji2-1.3.0/res
+com.sonymusic.app-annotation-experimental-1.4.0-27 /Users/datamatics/.gradle/caches/transforms-3/7b061198cdcdd1ea6378b2ad45d1d6cd/transformed/annotation-experimental-1.4.0/res
+com.sonymusic.app-sqlite-2.4.0-28 /Users/datamatics/.gradle/caches/transforms-3/7b57110ca4fd624772368dc993afb715/transformed/sqlite-2.4.0/res
+com.sonymusic.app-runtime-release-29 /Users/datamatics/.gradle/caches/transforms-3/7e5723ac611312e3d24e17f6a252381c/transformed/runtime-release/res
+com.sonymusic.app-savedstate-ktx-1.2.1-30 /Users/datamatics/.gradle/caches/transforms-3/849c1d45e6f215ee3a37343d3a9cbbdd/transformed/savedstate-ktx-1.2.1/res
+com.sonymusic.app-ui-release-31 /Users/datamatics/.gradle/caches/transforms-3/863ee830440728c0e4044e19774acd3b/transformed/ui-release/res
+com.sonymusic.app-ui-text-release-32 /Users/datamatics/.gradle/caches/transforms-3/89fb9eed7ba2baa16842570ad8606d79/transformed/ui-text-release/res
+com.sonymusic.app-ui-unit-release-33 /Users/datamatics/.gradle/caches/transforms-3/955adc69a1be008f17ce881b01c7451d/transformed/ui-unit-release/res
+com.sonymusic.app-ui-geometry-release-34 /Users/datamatics/.gradle/caches/transforms-3/9990892c80383f0969d3762112308dd0/transformed/ui-geometry-release/res
+com.sonymusic.app-animation-release-35 /Users/datamatics/.gradle/caches/transforms-3/9c687a7306913eee8acf525d04653d4a/transformed/animation-release/res
+com.sonymusic.app-animation-core-release-36 /Users/datamatics/.gradle/caches/transforms-3/9cf2146f8c8a9b27d1269e93afd09715/transformed/animation-core-release/res
+com.sonymusic.app-savedstate-1.2.1-37 /Users/datamatics/.gradle/caches/transforms-3/a71f915dc780b4ac6da258d576747fb6/transformed/savedstate-1.2.1/res
+com.sonymusic.app-core-1.12.0-38 /Users/datamatics/.gradle/caches/transforms-3/aa1c2eef465b4c48c962443a0a5cf8c5/transformed/core-1.12.0/res
+com.sonymusic.app-lifecycle-livedata-core-ktx-2.7.0-39 /Users/datamatics/.gradle/caches/transforms-3/ae40156f207e29fb575e5edc7348e403/transformed/lifecycle-livedata-core-ktx-2.7.0/res
+com.sonymusic.app-lifecycle-process-2.7.0-40 /Users/datamatics/.gradle/caches/transforms-3/b4910df6ee958c47f2e52899527f41b2/transformed/lifecycle-process-2.7.0/res
+com.sonymusic.app-activity-ktx-1.8.2-41 /Users/datamatics/.gradle/caches/transforms-3/b5f1622c6b88d86332d953d313e009ac/transformed/activity-ktx-1.8.2/res
+com.sonymusic.app-ui-test-manifest-1.6.1-42 /Users/datamatics/.gradle/caches/transforms-3/bbc1a714a9f9975e64715f0804757a89/transformed/ui-test-manifest-1.6.1/res
+com.sonymusic.app-appcompat-resources-1.6.1-43 /Users/datamatics/.gradle/caches/transforms-3/bd4e4af2588e1c71cd18252a859552dc/transformed/appcompat-resources-1.6.1/res
+com.sonymusic.app-fragment-1.5.1-44 /Users/datamatics/.gradle/caches/transforms-3/bee6e32a14618af677f01311bcde5cb7/transformed/fragment-1.5.1/res
+com.sonymusic.app-lifecycle-livedata-2.7.0-45 /Users/datamatics/.gradle/caches/transforms-3/c3c193640282791201c73bcd76899298/transformed/lifecycle-livedata-2.7.0/res
+com.sonymusic.app-activity-compose-1.8.2-46 /Users/datamatics/.gradle/caches/transforms-3/c5acebe1cb8fa9b1d0a396cf2b0fdcb4/transformed/activity-compose-1.8.2/res
+com.sonymusic.app-hilt-navigation-compose-1.1.0-47 /Users/datamatics/.gradle/caches/transforms-3/cb0ebbe396dda5ceee915b59230ca797/transformed/hilt-navigation-compose-1.1.0/res
+com.sonymusic.app-ui-util-release-48 /Users/datamatics/.gradle/caches/transforms-3/cfc92c511d7b9d4b1aad958a48e734b3/transformed/ui-util-release/res
+com.sonymusic.app-lifecycle-runtime-2.7.0-49 /Users/datamatics/.gradle/caches/transforms-3/d0c702942685497a78ae64722ce77989/transformed/lifecycle-runtime-2.7.0/res
+com.sonymusic.app-lifecycle-viewmodel-compose-2.7.0-50 /Users/datamatics/.gradle/caches/transforms-3/d4aec9c86577ba714977eac9d1f83d43/transformed/lifecycle-viewmodel-compose-2.7.0/res
+com.sonymusic.app-material-release-51 /Users/datamatics/.gradle/caches/transforms-3/d7535028cd1663f7da9c03a0461c57ce/transformed/material-release/res
+com.sonymusic.app-material-ripple-release-52 /Users/datamatics/.gradle/caches/transforms-3/d7d9a9f5a91f89d18450831c8f4198a5/transformed/material-ripple-release/res
+com.sonymusic.app-lifecycle-runtime-ktx-2.7.0-53 /Users/datamatics/.gradle/caches/transforms-3/da99f9da9d90e93556340b627310ee01/transformed/lifecycle-runtime-ktx-2.7.0/res
+com.sonymusic.app-ui-graphics-release-54 /Users/datamatics/.gradle/caches/transforms-3/ed965006c8da65debe65fdb13b8e5fc4/transformed/ui-graphics-release/res
+com.sonymusic.app-navigation-runtime-2.7.7-55 /Users/datamatics/.gradle/caches/transforms-3/edb851d4b800022ae7def0e8684c324e/transformed/navigation-runtime-2.7.7/res
+com.sonymusic.app-navigation-common-2.7.7-56 /Users/datamatics/.gradle/caches/transforms-3/f798ea4a7d3ae8bb7a39abcf99cbf5f7/transformed/navigation-common-2.7.7/res
+com.sonymusic.app-foundation-release-57 /Users/datamatics/.gradle/caches/transforms-3/fbaf481e2465b4d981848db61b4738cd/transformed/foundation-release/res
+com.sonymusic.app-resValues-58 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build/generated/res/resValues/debug
+com.sonymusic.app-packageDebugResources-59 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.sonymusic.app-packageDebugResources-60 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.sonymusic.app-debug-61 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.sonymusic.app-debug-62 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/debug/res
+com.sonymusic.app-main-63 /Users/datamatics/projects/AI/RnD/Agentic AI framework/GAF-CLI-v1/GAF-CLI-v1/workspace/generated_project/app/src/main/res
